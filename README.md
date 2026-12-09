@@ -1,5 +1,7 @@
 # PopField
 
+The supplementary materials, including additional experimental results and implementation details, will be made available in a future version of the paper on arXiv.
+
 Graph-free spatiotemporal forecasting via shared **population-field interaction**.
 
 This repository supports **seven datasets with one training entry point**:
