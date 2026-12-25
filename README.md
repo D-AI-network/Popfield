@@ -122,9 +122,9 @@ bash scripts/run_all.sh
 
 | Dataset | Nodes | Target in default config | Interval | Input → Output | Split | Metric mask |
 |---|---:|---|---|---|---|---:|
-| NYCTaxi | 75 | inflow | 30 min | 6 → 1 | 7:1:2 | true ≥ 10 |
-| CHIBike | 270 | outflow | 30 min | 6 → 1 | 7:1:2 | true ≥ 5 |
-| T-Drive | 1024 | inflow | 60 min | 6 → 1 | 7:1:2 | true ≥ 10 |
+| NYCTaxi | 75 | inflow/outflow | 30 min | 6 → 1 | 7:1:2 | true ≥ 10 |
+| CHIBike | 270 | inflow/outflow | 30 min | 6 → 1 | 7:1:2 | true ≥ 5 |
+| T-Drive | 1024 | inflow/outflow | 60 min | 6 → 1 | 7:1:2 | true ≥ 10 |
 
 Only the selected target channel is used as input and output for the grid benchmark.
 
